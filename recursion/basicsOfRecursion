@@ -1,0 +1,6 @@
+def greet():
+    print("Nitigya")
+    greet()
+    
+greet()
+greet()
